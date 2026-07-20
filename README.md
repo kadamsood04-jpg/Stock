@@ -141,3 +141,4 @@ The platform produces interactive visual diagrams:
 - **Explainability Maps**: Detailed local indicators analysis showing exactly which feature shifted the price.
 - **LSTM Loss Curves**: Diagnostic charts displaying training convergence over epochs.
 - **Forecast Envelopes**: Shaded regions representing 95% prediction confidence.
+# Stock
