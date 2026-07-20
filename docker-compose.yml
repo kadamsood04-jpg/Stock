@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  stock-prediction-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: stock_prediction_dashboard
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./saved_models:/app/saved_models
+      - ./data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped

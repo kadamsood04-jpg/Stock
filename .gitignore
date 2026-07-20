@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python cache & compiles
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Saved models & data outputs
+saved_models/*
+!saved_models/.gitkeep
+data/*
+!data/.gitkeep
+*.log
+prediction_history.json
+
+# System / IDE settings
+.DS_Store
+.idea/
+.vscode/
